@@ -2,18 +2,18 @@
 
 # I'm Jose!
 
-This repository documents the journey of learning and building in code. Focused on CS50X and expanding into development and ethical hacking. Every thing I do here is simply another page in the book of this account.
+This repository documents my journey, accomplishments, and current focus(s).
 
 ---
 ## Certification(s):
-- HarvardX CS50
+- HarvardX CS50 [Verifiable Cert](https://courses.edx.org/certificates/445f4d913d72424989be951e9b55b1cc)
 
 ## Current Focus
 - Learning React
 - Hacking & Development: Scripts, tools, and practical experiments.
 
 ## Skills
-- **Languages:** C | Python | HTML | CSS | JavaScript | Bash
+- **Languages:** C | Python | HTML | CSS | JavaScript | Bash | React
 - **Domains:** Web development, algorithms, pentesting basics
 
 ## How to Use
