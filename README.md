@@ -7,7 +7,7 @@ This repository documents my journey, accomplishments, and current focus(s).
 ---
 ## Certification(s):
 - HarvardX CS50 [Verifiable Cert](https://courses.edx.org/certificates/445f4d913d72424989be951e9b55b1cc)
-- Codedx The Origins I: HTML [Verifiable Cert](https://www.credential.net/2237e7df-3ca4-40d5-805f-c4e9a4e7b091#acc.bVXZd1u3)
+- Codedx The Origins I: HTML [Verifiable Cert](https://www.codedex.io/certificates/2237e7df-3ca4-40d5-805f-c4e9a4e7b091)
 
 ## Current Focus
 - Learning React
